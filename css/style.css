@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+.container-principal{
+    background-color: #fff;
+    display: block;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    
+
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 0;
+    background-color: #aa17ff;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    overflow: hidden;
+}
+.header-foto img{
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+}
+
+.header-info{
+    padding: 20px 1px;
+    flex: 1;
+}
+
+.header-info h1{
+    font-size: 39px;
+    color: #fff;
+    margin-bottom: 1px;
+    white-space: nowrap;
+}
+
+.header-info h2{
+    font-size: 20px;
+    padding: 2px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.header-info p a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    transition: 0.3s;
+}
+.header-info p a:hover {
+    color: #5c016e;
+}
+
+.header-redes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 40px;
+    gap: 5px;
+    min-width: 120px;
+    white-space: nowrap;
+}
+
+.header-redes p a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.header-redes p a:hover {
+    color: #5c016e;
+}
+
+.header-redes i{
+    font-size: 18px;
+}
+
+.container-sobre {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.sobre {
+    padding: 30px;
+}
+
+.sobre-titulo {
+    font-size: 28px;
+    font-weight: 600;
+    color: #5c016e;
+    margin-bottom: 8px;
+}
+
+.sobre-linha {
+    width: 100%;
+    height: 2px;
+    background-color: #b3b3b3;
+    border: none;
+    margin-bottom: 25px;
+}
+
+.sobre-texto{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+.btn-cv {
+    display: inline-block;
+    background-color: #aa17ff;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.5s;   
+}
+.btn-cv:hover {
+    background-color: #5c016e;
+}
+
+.container-mapa-skills {
+    display: grid;
+    grid-template-columns: 69% 31%;
+    gap: 30px;
+    width: 100%;
+    align-items: start;
+    padding: 0px 30px;
+    color: #444;
+}
+
+.lista-carreira {
+    position: relative; 
+    padding-left: 3px;  
+    margin-top: 20px;   
+}
+
+.lista-carreira::before {
+    content: "";
+    position: absolute;
+    left: 21px;
+    width: 3px;
+    top: 4px; 
+    bottom: 0;
+    background-color: #5c016e;
+    border-radius: 20px;
+}
+
+.skills {
+    width: 400px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+.linha-skills{
+    width: 330px;
+}
+.titulo-mapa, .titulo-skills {
+    font-size: 26px;
+    color: #622f7a;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.skills h3 {
+    margin-top: 5px;
+}
+
+.skills p{
+    margin-bottom: 0px;
+}
+
+.etapa {
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 40px;
+}
+
+.etapa::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    background-color: #5c016e;
+    border-radius: 50%;
+}
+
+.etapa p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.etapa h4 {
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.etapa ul {
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+.etapa h3 {
+    margin-bottom: 15px;
+}
+
+.skill {
+    margin: 12px 0;
+}
+
+.skill span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.barra {
+    width: 35%;
+    height: 8px;
+    background-color: #dcdcdc;
+    border-radius: 20px;
+    margin-top: 4px;
+    overflow: hidden;
+}
+
+.nivel {
+    height: 100%;
+    background-color: #5c016e;
+    border-radius: 20px;
+}
+
+.skill-tag {
+    background: #f3e8ff; 
+    color: #5e2295; 
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-block;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    white-space: nowrap;
+}
+
+.roadmap-tags {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.roadmap-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.roadmap-tags .skill-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 6px 16px;
+    text-align: center;
+    font-size: 14px;
+}
